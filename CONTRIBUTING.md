@@ -1,0 +1,3 @@
+If you are interested in contributing changes to the codebase, please open an [Issue](https://github.com/NEONScience/NEON-geolocation-python/issues) for discussion prior to submitting a pull request. Because the neongeo package is closely tied to the [NEON API](https://data.neonscience.org/data-api/), there may be dependencies or work in progress that are not apparent to the user. 
+
+If you have suggestions for bug fixes or feature requests, you can open an [Issue](https://github.com/NEONScience/NEON-geolocation-python/issues) or contact us using the NEON [Contact Us](https://www.neonscience.org/about/contact-us) page.
